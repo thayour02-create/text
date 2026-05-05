@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+</head>
+<body>
+    section {
+    background-color: pink;
+  }
+    <h1> Create Your Account </h1>
+    <form action="/register" method="post"></form>
+    <fieldset>
+        <legend><strong>Personal Details</strong>   </legend>  
+    <label for="fname">First Name:</label>
+    <input type="text" id="fname" name="fname" required> <br>
+    <label for="lname">Last Name:</label>
+    <input type="text" id="lname" name="lname" required> <br>
+    <label for="dob"> Date of Birth:</label>
+    <input type="text" id="dob" name="dob" required> <br>
+    </fieldset>
+    <legeng><strong> Account Details </strong> </legeng>
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required> <br>
+    <label for="password"> password</label>
+    <input type="text" id="password" name="password" required><br>
+    <label for="course"> course:</label>
+    <select id="course" name="course">
+        <option value="html"> HTML Fundamentals </option>
+        <option value="css"> CSS Styling</option>
+        <option value="js"> Java Script</option>
+</fieldset>
+</form>
+</body>
+</html>
